@@ -14,5 +14,6 @@
 - [[Mavlink]]
 - [[Tabs]]
 - [[Other]]
+- [[Purchasing Information]]
 
 ### [[Widgets]]
