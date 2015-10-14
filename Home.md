@@ -9,11 +9,11 @@
 ## Firmware
 ### [[Basic concepts a.k.a. "README FIRST"]]
 ### Configuration
+- [[Configuration Tool]]
 - [[Video display]]
 - [[Serial port]]
 - [[Mavlink]]
 - [[Tabs]]
 - [[Other]]
-- [[Purchasing Information]]
 
 ### [[Widgets]]
