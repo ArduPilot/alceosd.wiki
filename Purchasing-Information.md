@@ -1,1 +1,1 @@
-How do we purchase one?
+The OSD can be purchased [here](http://www.satxo.com/)
