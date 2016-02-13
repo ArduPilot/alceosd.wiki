@@ -1,9 +1,14 @@
 # AlceOSD
 
-## Hardware
+## Hardware (prototype boards)
 - [[AlceOSD 0v1]]
 - [[AlceOSD 0v2]]
-- AlceOSD 0v3
+
+## Hardware (production boards)
+- [[AlceOSD 0v3]]
+- [[AlceOSD 0v3b]]
+
+
 
 
 ## Firmware
