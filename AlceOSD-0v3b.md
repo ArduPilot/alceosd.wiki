@@ -54,7 +54,7 @@ NOTE: TX and RX pins are **5V tolerant**
 | 4   | N.C.         |             |
 | 5   | N.C.         |             |
 | 6   | GND          |             |
-NOTE: RX pin is 5V tolerant but **TX pin is not**. However, connecting a 5V device to this port is not a problem. Just make sure you never connect an output pin from other 5V device to the TX pin of the OSD.
+NOTE: RX pin is 5V tolerant but **TX pin is not**. However, connecting a 5V device to this port is not a problem. Just make sure you never connect an output pin from other 5V device to the TX pin of the OSD. 5V pin is required to be connected if square board is powered by 12V (Vout or Vin).
 
 ## ICSP / USART4
 | Pin | Description  | dsPIC pin   |
