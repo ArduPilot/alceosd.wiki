@@ -21,7 +21,7 @@
 | 2   | Video Voltage  |
 | 3   | GND            |
 
-NOTE: Video voltage (pin 2 on both connectors) is not used by the OSD.
+NOTE: Video voltage (pin 2 on both connectors) is not used by the OSD. Power board by 5V pin (USART1 or USART3)
 
 
 ## USART1
