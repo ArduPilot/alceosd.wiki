@@ -48,14 +48,16 @@ NOTE: TX and RX pins are **5V tolerant**
 ## USART3
 | Pin | Description  | dsPIC pin   |
 | ---:| ------------ | ----------- |
-| 1   | 5V           |             |
-| 2   | RX           | 11 (RPI45)  |
-| 3   | TX           | 43 (RP39)   |
-| 4   | N.C.         |             |
-| 5   | N.C.         |             |
-| 6   | GND          |             |
-NOTE: RX pin is 5V tolerant but **TX pin is not**. However, connecting a 5V device to this port is not a problem. Just make sure you never connect an output pin from other 5V device to the TX pin of the OSD. Please keep 5V pin connected if square board is powered by 12V (Vout or Vin).
-![](https://lh3.googleusercontent.com/--IRVoyUb70s/VwAHryROvmI/AAAAAAAAEOQ/9lyPMqNyQWsnl5RmkgtgqjihWVpGM8dkw/s1600/alceosd0v3b_usart3.JPG)
+| 1   | GND          |             |
+| 2   | N.C.         |             |
+| 3   | N.C.         |             |
+| 4   | TX           | 43 (RP39)   |
+| 5   | RX           | 11 (RPI45)  |
+| 6   | 5V           |             |
+NOTES:
+- Pinout is *reversed* from Pixhawk telemetry connectors (AlceOSD pin1 <-> Pixhawk pin6; AlceOSD pin2 <-> Pixhawk pin5; ...)
+- RX pin is 5V tolerant but **TX pin is not**. However, connecting a 5V device to this port is not a problem. Just make sure you never connect an output pin from other 5V device to the TX pin of the OSD.
+
 
 ## ICSP / USART4
 | Pin | Description  | dsPIC pin   |
