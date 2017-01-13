@@ -7,7 +7,7 @@
 ## Hardware (production boards)
 - [[AlceOSD 0v3]]
 - [[AlceOSD 0v3b]]
-
+- [[AlceOSD 0v4]]
 
 
 
